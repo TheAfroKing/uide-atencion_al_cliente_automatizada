@@ -29,7 +29,7 @@ El enfoque del **Grupo 8 (Tema 3: eCommerce)** es demostrar cómo cualquier nego
 | :--- | 
 | **Kevin Alexander Mejia Quillupangui** | 
 | **Isaac Alfredo Hernandez Rey** | 
-| **Samuel Avalos** | 
+| **Samuel Alejandro Avalos Pazmiño** | 
 | **César Fabián Paredes Pintado** | 
 ---
 
