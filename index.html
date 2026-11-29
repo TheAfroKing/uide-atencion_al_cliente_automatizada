@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PasoUrbano — Tienda Demo de Calzado | UIDE Vinculación con la Sociedad</title>
+  <meta name="description" content="Tienda demo de eCommerce de calzado con atención al cliente automatizada mediante Chatling. Proyecto de Vinculación con la Sociedad — UIDE, Grupo 8." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <!-- Barra superior informativa del proyecto UIDE -->
+  <div class="announcement-bar" role="region" aria-label="Aviso de demostración académica">
+    <div class="container announcement-bar__inner">
+      <p class="announcement-bar__text">
+        <span class="pill-demo">DEMO UIDE</span>
+        Vinculación con la Sociedad · Grupo 8 (eCommerce) — Prueba el asistente virtual en la esquina inferior derecha
+      </p>
+      <div class="announcement-bar__actions">
+        <button type="button" class="link-inline" data-open-chat>Abrir asistente IA</button>
+        <span aria-hidden="true">·</span>
+        <a href="#proyecto-uide" class="link-inline">Sobre el proyecto</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cabecera principal -->
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="#" class="brand" aria-label="PasoUrbano Inicio">
+        <span class="brand__mark" aria-hidden="true">PU</span>
+        <span class="brand__text">
+          <strong>PasoUrbano</strong>
+          <small>Calzado · Tienda Demo</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#asistente-ia">Asistente IA</a>
+        <a href="#guia-tallas">Tallas</a>
+        <a href="#faq">Preguntas</a>
+        <a href="#proyecto-uide">Proyecto UIDE</a>
+      </nav>
+
+      <div class="header__tools">
+        <label class="search-box" aria-label="Buscar zapatos">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input id="search-input" type="search" placeholder="Buscar modelo o estilo..." autocomplete="off" />
+        </label>
+
+        <button type="button" class="btn btn--ghost btn--sm header-chat-btn" data-open-chat>
+          <span class="status-dot" aria-hidden="true"></span>
+          Asistente IA
+        </button>
+
+        <button type="button" class="cart-trigger" id="open-cart-btn" aria-label="Abrir carrito de compras">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+            <path d="M3 6h18"></path>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-trigger__badge" id="cart-count" aria-live="polite">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero editorial -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="eyebrow">Colección 2026 · Atención Automatizada 24/7</span>
+          <h1 class="hero__title">Calzado diseñado para cada paso, con soporte inteligente al instante.</h1>
+          <p class="hero__subtitle">
+            Explora nuestra tienda demostrativa de calzado y conversa con nuestro asistente virtual impulsado por
+            <strong>Chatling</strong> para resolver dudas sobre tallas, envíos, cambios y métodos de pago en segundos.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#catalogo" class="btn btn--primary">Explorar catálogo</a>
+            <button type="button" class="btn btn--secondary" data-open-chat>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+              Hablar con el Asistente IA
+            </button>
+          </div>
+
+          <ul class="hero__perks" aria-label="Beneficios de la tienda">
+            <li>
+              <strong>Envío gratis</strong>
+              <span>Pedidos desde $80</span>
+            </li>
+            <li>
+              <strong>Cambios sin costo</strong>
+              <span>Hasta 15 días en tallas</span>
+            </li>
+            <li>
+              <strong>Soporte 24/7</strong>
+              <span>Chatbot Chatling activo</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero-card">
+            <span class="hero-card__tag">Destacado · -15%</span>
+            <img
+              src="./assets/img/shoe-running.jpg"
+              alt="Zapatilla deportiva AeroPulse Pro en color vino y blanco"
+              class="hero-card__img"
+              width="600"
+              height="600"
+              fetchpriority="high"
+            />
+            <div class="hero-card__footer">
+              <div>
+                <p class="hero-card__category">Running Profesional</p>
+                <h2 class="hero-card__name">AeroPulse Pro</h2>
+              </div>
+              <div class="hero-card__price-box">
+                <span class="price-old">$105.00</span>
+                <strong class="price-current">$89.90</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-assistant-pill" role="note">
+            <span class="status-dot" aria-hidden="true"></span>
+            <div>
+              <strong>¿Dudas con tu talla?</strong>
+              <span>El asistente virtual responde en segundos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo interactivo -->
+    <section id="catalogo" class="section catalog">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Nuestra Selección</span>
+            <h2 class="section-title">Catálogo de Calzado</h2>
+          </div>
+          <div class="catalog__controls">
+            <div class="filter-chips" id="category-filters" role="tablist" aria-label="Filtrar por categoría">
+              <button type="button" class="chip is-active" data-category="Todos" role="tab" aria-selected="true">Todos</button>
+              <button type="button" class="chip" data-category="Running" role="tab" aria-selected="false">Running</button>
+              <button type="button" class="chip" data-category="Urbano" role="tab" aria-selected="false">Urbano</button>
+              <button type="button" class="chip" data-category="Trail" role="tab" aria-selected="false">Trail</button>
+              <button type="button" class="chip" data-category="Casual" role="tab" aria-selected="false">Casual</button>
+              <button type="button" class="chip" data-category="Formal" role="tab" aria-selected="false">Formal</button>
+              <button type="button" class="chip" data-category="Botas" role="tab" aria-selected="false">Botas</button>
+            </div>
+
+            <label class="sort-select">
+              <span class="sr-only">Ordenar productos</span>
+              <select id="sort-select" aria-label="Ordenar productos">
+                <option value="featured">Ordenar: Destacados</option>
+                <option value="price-asc">Precio: menor a mayor</option>
+                <option value="price-desc">Precio: mayor a menor</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <p class="catalog__meta" id="catalog-count" aria-live="polite">Mostrando 6 modelos disponibles</p>
+
+        <div class="product-grid" id="product-grid">
+          <!-- Renderizado dinámicamente desde assets/js/app.js -->
+        </div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <p>No encontramos modelos que coincidan con tu búsqueda.</p>
+          <button type="button" class="btn btn--secondary btn--sm" id="reset-filters-btn">Ver todo el catálogo</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección interactiva del Asistente Virtual Chatling -->
+    <section id="asistente-ia" class="section assistant-showcase">
+      <div class="container">
+        <div class="assistant-panel">
+          <div class="assistant-panel__intro">
+            <span class="eyebrow eyebrow--light">Atención al Cliente Automatizada</span>
+            <h2 class="section-title section-title--light">Prueba el chatbot de Chatling en vivo</h2>
+            <p>
+              Durante una venta en línea, las preguntas sin respuesta hacen que los clientes abandonen el carrito.
+              Con un asistente automatizado integrado en tu sitio WordPress o HTML, tu negocio responde
+              <strong>24 horas al día, los 7 días de la semana</strong>.
+            </p>
+            <div class="assistant-panel__actions">
+              <button type="button" class="btn btn--gold" data-open-chat>Abrir chat ahora</button>
+              <a href="./docs/guia-wordpress.md" class="btn btn--outline-light">Ver guía WordPress</a>
+              <a href="./docs/guia-html-propio.md" class="btn btn--outline-light">Ver guía HTML</a>
+            </div>
+          </div>
+
+          <div class="prompt-cards" aria-label="Preguntas de ejemplo para probar el chatbot">
+            <p class="prompt-cards__label">Haz clic en cualquier pregunta sugerida para abrir el asistente:</p>
+            <button type="button" class="prompt-card" data-chat-prompt="¿Qué modelos de zapatos deportivos tienen disponibles y cuánto cuestan?">
+              <span class="prompt-card__tag">Catálogo</span>
+              <strong>“¿Qué modelos deportivos tienen y cuánto cuestan?”</strong>
+            </button>
+            <button type="button" class="prompt-card" data-chat-prompt="¿Hacen envíos a todo el Ecuador y cuál es el tiempo de entrega?">
+              <span class="prompt-card__tag">Envíos</span>
+              <strong>“¿Hacen envíos a todo el país y cuánto tardan?”</strong>
+            </button>
+            <button type="button" class="prompt-card" data-chat-prompt="¿Cómo funciona la política de cambio de talla si no me queda el zapato?">
+              <span class="prompt-card__tag">Garantía</span>
+              <strong>“¿Cómo solicito un cambio de talla si no me queda?”</strong>
+            </button>
+            <button type="button" class="prompt-card" data-chat-prompt="¿Qué métodos de pago aceptan en la tienda online?">
+              <span class="prompt-card__tag">Pagos</span>
+              <strong>“¿Qué métodos de pago aceptan en la tienda?”</strong>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guía de Tallas + Preguntas Frecuentes -->
+    <section id="guia-tallas" class="section info-split">
+      <div class="container info-split__grid">
+        <div class="card-surface">
+          <span class="eyebrow">Ajuste Perfecto</span>
+          <h2 class="section-title">Guía rápida de tallas</h2>
+          <p class="muted">
+            Mide tu pie desde el talón hasta la punta del dedo más largo al final del día y compara con la tabla:
+          </p>
+
+          <div class="table-wrap">
+            <table class="size-table">
+              <thead>
+                <tr>
+                  <th scope="col">Talla EU</th>
+                  <th scope="col">US Hombre</th>
+                  <th scope="col">US Mujer</th>
+                  <th scope="col">Largo (cm)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>36</td><td>4.5</td><td>6.0</td><td>23.0 cm</td></tr>
+                <tr><td>37</td><td>5.0</td><td>6.5</td><td>23.5 cm</td></tr>
+                <tr><td>38</td><td>6.0</td><td>7.5</td><td>24.2 cm</td></tr>
+                <tr><td>39</td><td>6.5</td><td>8.0</td><td>24.8 cm</td></tr>
+                <tr><td>40</td><td>7.5</td><td>9.0</td><td>25.5 cm</td></tr>
+                <tr><td>41</td><td>8.0</td><td>9.5</td><td>26.2 cm</td></tr>
+                <tr><td>42</td><td>9.0</td><td>10.5</td><td>27.0 cm</td></tr>
+                <tr><td>43</td><td>10.0</td><td>11.5</td><td>27.8 cm</td></tr>
+                <tr><td>44</td><td>10.5</td><td>12.0</td><td>28.5 cm</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div id="faq" class="card-surface">
+          <span class="eyebrow">Ayuda Rápida</span>
+          <h2 class="section-title">Preguntas frecuentes</h2>
+          <p class="muted">
+            Respuestas clave sobre el funcionamiento de nuestra tienda demostrativa. También puedes preguntarle al chatbot.
+          </p>
+
+          <div class="faq-list">
+            <details open>
+              <summary>¿En cuánto tiempo llegan los pedidos?</summary>
+              <p>En Quito y Guayaquil entregamos entre 24 y 48 horas laborables; en el resto del Ecuador el tiempo estimado es de 2 a 4 días hábiles.</p>
+            </details>
+            <details>
+              <summary>¿Puedo cambiar la talla si el calzado no me queda?</summary>
+              <p>Sí. Tienes hasta 15 días calendario desde la recepción del pedido para solicitar un cambio de talla sin costo adicional, siempre que el producto no haya sido usado en exteriores.</p>
+            </details>
+            <details>
+              <summary>¿Cómo puedo integrar este mismo chatbot en mi emprendimiento?</summary>
+              <p>Es totalmente gratuito para empezar con Chatling. Revisa nuestras guías en español para WordPress y para HTML propio disponibles en el repositorio del proyecto.</p>
+            </details>
+            <details>
+              <summary>¿Esta tienda realiza cobros reales?</summary>
+              <p>No. <strong>PasoUrbano</strong> es una página demostrativa creada con fines educativos por estudiantes de la UIDE para mostrar en vivo cómo funciona la atención al cliente automatizada en un eCommerce.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección académica UIDE -->
+    <section id="proyecto-uide" class="section academic-section">
+      <div class="container">
+        <div class="academic-card">
+          <div class="academic-card__brand">
+            <img src="./uide-logo.png" alt="Logo Universidad Internacional del Ecuador (UIDE)" class="uide-logo" width="220" height="100" loading="lazy" />
+            <div>
+              <span class="eyebrow">Vinculación con la Sociedad</span>
+              <h2 class="section-title">Grupo 8 · Tema 3: eCommerce</h2>
+              <p class="muted">
+                <strong>Atención al cliente automatizada con Chatling.</strong> Material demostrativo creado para las
+                charlas de capacitación comunitaria junto a la fundación aliada, ayudando a emprendedores a incorporar
+                herramientas digitales gratuitas y fáciles de usar en sus tiendas.
+              </p>
+            </div>
+          </div>
+
+          <div class="academic-card__details">
+            <div>
+              <h3 class="mini-heading">Integrantes del Equipo</h3>
+              <ul class="team-list">
+                <li>Kevin Alexander Mejia Quillupangui</li>
+                <li>Isaac Alfredo Hernandez Rey</li>
+                <li>Samuel Avalos</li>
+                <li>Cesar Paredes Pintado</li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="mini-heading">Documentación y Recursos</h3>
+              <ul class="resource-list">
+                <li><a href="./README.md">Documentación general (README)</a></li>
+                <li><a href="./docs/guia-wordpress.md">Guía en español: Implementación en WordPress</a></li>
+                <li><a href="./docs/guia-html-propio.md">Guía en español: Implementación en HTML propio</a></li>
+                <li><a href="https://docs.chatling.ai/introduction" target="_blank" rel="noopener noreferrer">Documentación oficial de Chatling ↗</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div>
+        <p class="footer__brand"><strong>PasoUrbano</strong> · Demo eCommerce de Calzado</p>
+        <p class="footer__note">
+          Proyecto educativo — UIDE · Vinculación con la Sociedad · Grupo 8 (Atención al cliente automatizada).
+        </p>
+      </div>
+      <div class="footer__links">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#asistente-ia">Asistente IA</a>
+        <a href="./docs/guia-wordpress.md">Guía WordPress</a>
+        <a href="./docs/guia-html-propio.md">Guía HTML</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de vista rápida de producto (<dialog> nativo) -->
+  <dialog id="product-modal" class="modal" aria-labelledby="modal-title">
+    <div class="modal__box">
+      <button type="button" class="modal__close" id="close-product-modal" aria-label="Cerrar detalle">✕</button>
+      <div class="modal__grid">
+        <div class="modal__media">
+          <img id="modal-img" src="" alt="" />
+        </div>
+        <div class="modal__body">
+          <span id="modal-category" class="eyebrow"></span>
+          <h2 id="modal-title" class="modal__title"></h2>
+          <p id="modal-rating" class="modal__rating"></p>
+          <div class="modal__price-row">
+            <strong id="modal-price" class="modal__price"></strong>
+            <span id="modal-old-price" class="price-old"></span>
+          </div>
+          <p id="modal-desc" class="muted"></p>
+          <ul id="modal-specs" class="spec-list"></ul>
+
+          <div class="size-picker">
+            <span class="size-picker__label">Selecciona tu talla (EU):</span>
+            <div class="size-picker__grid" id="modal-sizes"></div>
+          </div>
+
+          <div class="modal__actions">
+            <button type="button" class="btn btn--primary" id="modal-add-btn">Agregar al carrito</button>
+            <button type="button" class="btn btn--secondary" id="modal-ask-ai-btn">Preguntar al asistente IA</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Panel lateral del carrito -->
+  <div class="drawer-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-drawer__header">
+      <h2>Tu carrito</h2>
+      <button type="button" class="icon-btn" id="close-cart-btn" aria-label="Cerrar carrito">✕</button>
+    </div>
+
+    <div class="shipping-progress" id="shipping-progress">
+      <p id="shipping-text">Agrega $80.00 para obtener envío gratis.</p>
+      <div class="progress-track">
+        <div class="progress-bar" id="shipping-bar" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <div class="cart-drawer__items" id="cart-items">
+      <!-- Renderizado por JS -->
+    </div>
+
+    <div class="cart-drawer__footer">
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <strong id="cart-subtotal">$0.00</strong>
+      </div>
+      <div class="cart-summary-row muted">
+        <span>Envío estimado</span>
+        <span id="cart-shipping">Por calcular</span>
+      </div>
+      <button type="button" class="btn btn--primary btn--full" id="checkout-btn" disabled>
+        Finalizar pedido (Demo)
+      </button>
+      <p class="cart-drawer__disclaimer">Sitio demostrativo educativo — no se procesan pagos reales.</p>
+    </div>
+  </aside>
+
+  <!-- Modal de confirmación de pedido demo -->
+  <dialog id="checkout-modal" class="modal modal--sm" aria-labelledby="checkout-title">
+    <div class="modal__box modal__box--padded">
+      <button type="button" class="modal__close" id="close-checkout-modal" aria-label="Cerrar confirmación">✕</button>
+      <span class="eyebrow">Simulación Completada</span>
+      <h2 id="checkout-title" class="modal__title">¡Pedido demostrativo registrado!</h2>
+      <p class="muted" id="checkout-summary"></p>
+      <div class="demo-callout">
+        <strong>¿Sabías qué?</strong> Con Chatling también puedes automatizar respuestas sobre el estado de pedidos,
+        cambios de talla y métodos de pago sin saturar tu WhatsApp ni tu correo.
+      </div>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--primary" id="checkout-done-btn">Seguir explorando</button>
+        <button type="button" class="btn btn--secondary" data-open-chat>Probar asistente IA</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Toast de notificaciones (en esquina inferior izquierda para nunca tapar el widget de Chatling) -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Lógica de la tienda demo -->
+  <script src="./assets/js/app.js" defer></script>
+
+  <!-- Script oficial de Chatling (Chatbot ID: 3312913572) -->
+  <script> window.chtlConfig = { chatbotId: "3312913572" } </script>
+  <script async data-id="3312913572" id="chtl-script" type="text/javascript" src="https://chatling.ai/js/embed.js"></script>
+</body>
+</html>
